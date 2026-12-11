@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá! Meu nome é Lohaine 👋
 
-<!--
-**lohainer01-maker/lohainer01-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na Unigrande, em busca da primeira oportunidade em tecnologia.
 
-Here are some ideas to get you started:
+## O que estou estudando
+- Análise e Desenvolvimento de Sistemas — Unigrande
+- Java, Python, JavaScript, HTML e CSS
+- PostgreSQL e SQL
+- Fundamentos de AWS
+- Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Idiomas
+- Inglês — básico, curso em andamento
+
+## Onde me encontrar
+- LinkedIn: https://www.linkedin.com/in/lohaineramos-dev

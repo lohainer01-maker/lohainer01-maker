@@ -4,6 +4,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na Unigrande e de Computaç�
 
 ## O que estou estudando
 - Análise e Desenvolvimento de Sistemas — Unigrande
+- Cloud Computing - Escola da Nuvem
 - Java, Python, JavaScript, HTML e CSS
 - PostgreSQL e SQL
 - Fundamentos de AWS

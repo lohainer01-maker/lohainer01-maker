@@ -1,6 +1,6 @@
 # Olá! Meu nome é Lohaine 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas na Unigrande, em busca da primeira oportunidade em tecnologia.
+Estudante de Análise e Desenvolvimento de Sistemas na Unigrande e de Computação em Nuvem na Escola da Nuvem, em busca da primeira oportunidade em tecnologia.
 
 ## O que estou estudando
 - Análise e Desenvolvimento de Sistemas — Unigrande
